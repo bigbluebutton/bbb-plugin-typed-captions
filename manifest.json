@@ -1,14 +1,20 @@
 {
   "requiredSdkVersion": "^1.0.0-beta.2",
   "name": "TypedCaptions",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "javascriptEntrypointUrl": "TypedCaptions.js",
   "localesBaseUrl": "locales",
   "dataChannels": [
-      {
-          "name": "typed-captions-data-channel",
-          "pushPermission": ["moderator", "presenter"],
-          "replaceOrDeletePermission": ["creator", "moderator"]
-      }
+    {
+      "name": "typed-captions-data-channel",
+      "pushPermission": [
+        "moderator",
+        "presenter"
+      ],
+      "replaceOrDeletePermission": [
+        "creator",
+        "moderator"
+      ]
+    }
   ]
 }
